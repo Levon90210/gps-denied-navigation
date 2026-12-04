@@ -28,6 +28,15 @@ WORKDIR /opt/ros_ws
 
 CMD ["bash"]
 
+# Gazebo Harmonic and ROS 2 integration
+FROM ros-base AS gazebo
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ros-jazzy-ros-gz \
+    && rm -rf /var/lib/apt/lists/*
+
+CMD ["bash"]
+
 # OpenVINS feasibility build
 FROM ros-base AS openvins
 
