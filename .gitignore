@@ -1,0 +1,36 @@
+# ROS 2 / colcon
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# CMake
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+
+# IDEs
+.idea/
+.vscode/
+
+# Operating systems
+.DS_Store
+
+# Local environment configuration
+.env
+
+# Generated recordings and experiments
+*.mcap
+*.db3
+*.bag
+*.tlog
+*.log
+
+# ArduPilot runtime state
+eeprom.bin
+sitl-state/
